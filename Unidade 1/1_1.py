@@ -21,6 +21,7 @@ def TTE(entrada, estadoAtual):
             proxEstado = 2;
     else:
         print(f'\nValor de entrada ({entrada}) inválido.');
+        proxEstado = estadoAtual;
 
     return proxEstado;
 
@@ -60,7 +61,7 @@ def main():
             print("ERRO: Entrada inválida, digite o valor 1 ou 0 \n");
             continue;
             
-        estadoAtual = TTE(entrada, estadoAtual)
+        estadoAtual = TTE(int(entrada), estadoAtual)
         print("Estado atualizado: ", estadoAtual);
         saidaDoEstado = VS(estadoAtual);
         print(f'Saída do estado atual: {saidaDoEstado} \n')
